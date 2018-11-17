@@ -3,7 +3,7 @@ DISTCHECK_CONFIGURE_FLAGS = --with-cursordir=\$${datadir}/icons
 SUBDIRS = handhelds redglass whiteglass
 
 MAINTAINERCLEANFILES = ChangeLog INSTALL
-EXTRA_DIST = genmakefile.sh
+EXTRA_DIST = genmakefile.sh README.md
 
 .PHONY: ChangeLog INSTALL
 
