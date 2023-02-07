@@ -29,7 +29,7 @@ AC_SUBST([XCURSORGEN])
 PKG_CHECK_MODULES(ICONDEFS, xcursor)
 pkg_cursordir=`$PKG_CONFIG --variable=icondir xcursor`
 AC_ARG_WITH(cursordir,
-        AC_HELP_STRING([--with-cursordir=<pathname>],
+        AS_HELP_STRING([--with-cursordir=<pathname>],
           [specify directory for cursor files (default is autodetected)]),
         [cursordir="$withval"], [cursordir="${pkg_cursordir}"])
 AC_SUBST([cursordir])
